@@ -1,1 +1,2 @@
-# Usage Manual
+# Introduction
+Hey there! This small wiki is a guide for using my setup. I presume that readers have basic knowledge of how Vim works, and are familiar with the paradigms very aptly articulated in this StackOverflow [post](http://stackoverflow.com/questions/1218390/what-is-your-most-productive-shortcut-with-vim/1220118).
