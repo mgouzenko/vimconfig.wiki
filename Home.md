@@ -1,2 +1,4 @@
 # Introduction
-Hey there! This small wiki is a guide for using my setup. I presume that readers have basic knowledge of how Vim works, and are familiar with the paradigms very aptly articulated in this StackOverflow [post](http://stackoverflow.com/questions/1218390/what-is-your-most-productive-shortcut-with-vim/1220118).
+Hey there! This small wiki is a guide for using my setup. Readers should have basic knowledge of how Vim works, and should be familiar with the paradigms very aptly articulated in this StackOverflow [post](http://stackoverflow.com/questions/1218390/what-is-your-most-productive-shortcut-with-vim/1220118). I'd like to emphasize that my intent is not for people to use my personal setup as it stands. Instead, I urge readers to play around with the setup and understand how it works. Then, go off and make your own! All the fun of Vim is that it's entirely customizable, and people who use it maintain highly specialized and lovingly-crafted setups.
+
+That said, there are ways that you SHOULDN'T use Vim. I didn't know these things at the beginning, and they bit me later on. I'll do my best to enumerate them as we go.
