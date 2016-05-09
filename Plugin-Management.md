@@ -8,3 +8,4 @@ Thankfully, Vim also has a built-in scripting language called vimscript - or vim
 * Syntax checking
 * Integration with Github
 * Note taking
+* And many more features...
