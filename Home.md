@@ -1,1 +1,1 @@
-# How to use this setup
+# Usage Manual
