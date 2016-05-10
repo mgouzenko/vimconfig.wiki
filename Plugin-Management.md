@@ -9,3 +9,9 @@ Thankfully, Vim also has a built-in scripting language called vimscript - or vim
 * Integration with Github
 * Note taking
 * And many more features...
+
+# But... why bother with plugins? Why not just use an IDE?
+Three reasons:
+1. Performance: While IDEs can be packed with useful features, they're often extremely heavyweight. With Vim, you only install the plugins that you personally need.
+2. Multiple programming languages: With the proper setup, Vim becomes a Swiss army knife for working in multiple languages. With my setup, I can open up C, Python, or Java code, and be certain that Vim will adapt to the language - because I configured it to do so. If, for example, you want to work on a Python project in Eclipse, you probably need to install a Python plugin anyway - which brings us back to the need for plugins and plugin management. And trust me, it's far easier to maintain plugins in Vim than in Eclipse.
+3. Working remotely: you can't write code on a remote server with an IDE. Technically, you can use X-forwarding, but this is slow and laggy and generally a really terrible idea. With a well-configured Vim setup, you can have all your plugins installed on the remote server with one shell script.
