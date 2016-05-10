@@ -10,6 +10,9 @@ Thankfully, Vim also has a built-in scripting language called vimscript - or vim
 * Note taking
 * And many more features...
 
+# Plugin Management
+TODO
+
 # But... why bother with plugins? Why not just use an IDE?
 Three reasons:
 
