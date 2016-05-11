@@ -20,6 +20,11 @@ A plugin consists of viml files that are located in various directories inside ~
 
 The oldschool way to install plugins was to literally copy their files to the appropriate folders. Thankfully, there's a tool to do this automatically for us! Enter [vundle](https://github.com/VundleVim/Vundle.vim).
 
+Vundle is a plugin manager, meaning that it automatically finds the plugins you need and drops their files in the correct location. Vundle actually puts each plugin in its own directory under ~/.vim/bundle. You might be asking, "how does Vim find all the appropriate directories to run the code for each plugin? Didn't we just establish the meaning of directories like `~/.vim/plugin` and `~/.vim/after`?" Vim can actually be configured to look for plugins in other locations, *besides* `~/.vim`. In particular, Vim inspects the `runtimepath` variable to see which directories to look in, and in which order to do so. To inspect your `runtimepath` variable, run the following command in Vim:
+
+    :echo &runtimepath
+
+Whenever Vundle installs a package in a subdirectory of `~/.vim/bundle`, it adds that package's directory to the `runtimepath`. Hence, Vim can correctly locate and run the code associated with each package.
 
 # But... why bother with plugins? Why not just use an IDE?
 Three reasons:
