@@ -11,7 +11,15 @@ Thankfully, Vim also has a built-in scripting language called vimscript - or vim
 * And many more features...
 
 # Plugin Management
-TODO
+A plugin consists of viml files that are located in various directories inside ~/.vim. Here's a list of some plugin directories:
+
+* ~/.vim/plugin/ - viml files that are run whenever you start vim
+* ~/.vim/after/ - viml files that are run after those in ~/.vim/plugin
+* ~/.vim/doc - documentation for plugins
+* Several other "hook" folders that play various roles
+
+The oldschool way to install plugins was to literally copy their files to the appropriate folders. Thankfully, there's a tool to do this automatically for us! Enter [vundle](https://github.com/VundleVim/Vundle.vim).
+
 
 # But... why bother with plugins? Why not just use an IDE?
 Three reasons:
