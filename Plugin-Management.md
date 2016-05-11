@@ -24,7 +24,17 @@ Vundle is a plugin manager, meaning that it automatically finds the plugins you 
 
     :echo &runtimepath
 
-Whenever Vundle installs a package in a subdirectory of `~/.vim/bundle`, it adds that package's directory to the `runtimepath`. Hence, Vim can correctly locate and run the code associated with each package.
+Whenever Vundle installs a package in a subdirectory of `~/.vim/bundle`, it adds that package's directory to the `runtimepath`. Hence, Vim can correctly locate and run the code associated with each plugin. Okay, but how do we *use* Vundle? The basic usage is to place a line like this into your vimrc file for each plugin that you need:
+
+    Plugin 'scrooloose/syntastic'
+
+The `scrooloose/syntastic` part corresponds to the github repo where this plugin is located. Then, restart Vim and run the following command:
+
+    :PluginInstall
+
+This command causes Vundle to automatically pull the files from `https://github.com/scrooloose/syntastic` into your `~/.vim/bundle` directory. When you next run Vim, Vundle modifies your `runtimepath` to include the root directory for each plugin.
+
+Note: There's another widely-used package manager called Pathogen. Use Vundle or Pathogen, but NOT both. Sometimes, plugins instruct you to install them with Pathogen, and not Vundle. If you're using Vundle (which I personally recommend), you should *ignore such instructions*. You can simply install the packages as I have specified above.
 
 # But... why bother with plugins? Why not just use an IDE?
 Three reasons:
