@@ -8,4 +8,3 @@ To see what plugins this setup uses, look through the vimrc file for `Plugin` li
 * [`tomtom/tcomment_vim`](https://github.com/tomtom/tcomment_vim): Plugin that supports commenting in many languages. Highlight a visual block and type `gc` to comment/uncomment those lines.
 * [`valloric/YouCompleteMe`](https://github.com/Valloric/YouCompleteMe): Automatic code completion. Hit `Tab` to cycle through suggestions.
 * [`kien/ctrlp.vim`](https://github.com/kien/ctrlp.vim): Fuzzy text searching for files. Hit `ctrl-p` to search.
-* 
